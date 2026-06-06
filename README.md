@@ -10,7 +10,7 @@ The goal of this project was to analyze 67.5 million rows of raw e-commerce even
 * **Predictive Modeling:** Python (Pandas, Scikit-Learn, Seaborn).
 
 ## 📊 Business Dashboard
-[**[View the Interactive Tableau Dashboard Here]([https://public.tableau.com/app/profile/rudresh.joshi/viz/E-Commerce_Funnel_Analysis/Dashboard1])**]
+**[View the Interactive Tableau Dashboard Here](https://public.tableau.com/app/profile/rudresh.joshi/viz/E-Commerce_Funnel_Analysis/Dashboard1)**
 
 * **Key Insight:** Identified a massive 85% funnel drop-off between viewing a product and adding it to the cart.
 
