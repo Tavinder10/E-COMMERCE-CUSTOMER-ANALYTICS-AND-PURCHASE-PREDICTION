@@ -4,116 +4,169 @@ E-commerce customer behaviour analysis and purchase propensity prediction using 
 
 # 🛒 E-Commerce Funnel Analysis & Purchase Prediction
 
-📊 An end-to-end data analytics and machine learning project that analyses customer shopping behaviour, identifies cart abandonment patterns, and predicts purchase likelihood using Logistic Regression.
+An end-to-end data analytics and machine learning project focused on understanding e-commerce customer behaviour, analysing purchase funnels, identifying cart abandonment, and predicting customer purchase likelihood.
 
-## 🎯 Project Overview
-
-E-commerce businesses attract large numbers of visitors, but only a small proportion convert into paying customers.
-
-This project analyses customer interactions across the shopping funnel to understand purchasing behaviour, identify potential drop-off points, and generate actionable business insights.
-
-It combines Python-based machine learning with an interactive Power BI dashboard.
-
-## 🚀 Business Objectives
-
-- 📈 Analyse customer engagement and shopping behaviour.
-- 🛍️ Understand purchase vs. non-purchase patterns.
-- 🛒 Identify cart abandonment trends.
-- 🤖 Predict customer purchase likelihood.
-- 💡 Generate data-driven recommendations to improve conversion.
-
-## 🧰 Tech Stack
-
-| Technology | Purpose |
-|---|---|
-| 🐍 Python | Data analysis and modelling |
-| 🐼 Pandas & NumPy | Data manipulation |
-| 🤖 Scikit-learn | Machine learning |
-| 📊 Matplotlib & Seaborn | Data visualisation |
-| 📉 Power BI | Interactive dashboard |
-| 📓 Jupyter Notebook | Model development |
-
-## 📂 Dataset
-
-The dataset contains approximately 29,094 customer records.
-
-| Feature | Description |
-|---|---|
-| `user_id` | Unique customer identifier |
-| `total_views` | Total product views |
-| `total_carts` | Products added to cart |
-| `total_removes` | Products removed from cart |
-| `made_purchase` | Purchase indicator (0/1) |
-
-🎯 **Target Variable:** `made_purchase`
-
-## ⚙️ Project Workflow
-
-1. 📥 Data loading and preprocessing.
-2. 🔍 Exploratory Data Analysis (EDA).
-3. 📊 Customer engagement and funnel analysis.
-4. 🧹 Feature scaling and train-test splitting.
-5. 🤖 Logistic Regression model development.
-6. 📈 Model evaluation.
-7. 📊 Power BI dashboard development.
-8. 💡 Business insights and recommendations.
-
-## 🤖 Machine Learning Model
-
-**Algorithm:** Logistic Regression
-
-Model configuration:
-- Class imbalance handling: `class_weight='balanced'`
-- Solver: `liblinear`
-- Regularisation: `C = 0.1`
-- Feature scaling: `StandardScaler`
-
-### 📊 Baseline Model Performance
-
-| Evaluation Metric | Score |
-|---|---:|
-| Accuracy | 94.07% |
-| Precision | 50.93% |
-| Recall | 99.16% |
-| F1-Score | 67.29% |
-| ROC-AUC | 0.9767 |
-
-*Note: These are previously obtained baseline results and should be verified against the final notebook before publication.*
-
-## 💡 Key Business Findings
-
-- 👥 Total customers analysed: **29,094**
-- 🛍️ Purchasing customers: **1,791**
-- 🚫 Non-purchasing customers: **27,303**
-- 📈 Purchase conversion rate: **6.16%**
-- 🛒 Customers who added to cart but did not purchase: **1,781**
-- ⚠️ Cart abandonment rate among cart users: **49.99%**
-
-## 📊 Power BI Dashboard
-
-The interactive dashboard provides an overview of:
-
-- Customer engagement metrics.
-- Product views, cart additions and purchases.
-- Purchase vs. non-purchase distribution.
-- Cart activity by purchase status.
-- Cart abandonment details.
-- Conversion and abandonment rates.
-
-## 💼 Business Recommendations
-
-1. Simplify the checkout experience.
-2. Investigate payment failures and unexpected checkout costs.
-3. Introduce targeted cart abandonment reminders.
-4. Provide personalised offers to high-intent customers.
-5. Use purchase propensity predictions to improve marketing efficiency.
-
-## 🏁 Conclusion
-
-This project demonstrates how machine learning and business intelligence can be integrated to understand customer behaviour and support business decision-making.
-
-By combining predictive analytics with interactive visualisation, the project provides a foundation for improving customer conversion and reducing cart abandonment.
+This project combines **Python, SQL, Machine Learning, and Power BI** to turn customer activity data into meaningful business insights.
 
 ---
 
+## 🎯 Project Objectives
+
+- 📊 Analyse customer engagement and shopping behaviour.
+- 🛍️ Understand the journey from product views to cart additions and purchases.
+- 🚨 Identify cart abandonment patterns.
+- 🤖 Build a Machine Learning model to predict purchase likelihood.
+- 💡 Generate actionable insights to help improve e-commerce conversions.
+
+---
+
+## 🧰 Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Data Visualisation | Matplotlib, Seaborn |
+| Database | SQLite |
+| SQL Analysis | CTEs, CASE WHEN, GROUP BY, Aggregate Functions |
+| Machine Learning | Scikit-learn, Logistic Regression |
+| Dashboard | Microsoft Power BI |
+| Development | VS Code, Jupyter Notebook |
+| Version Control | Git & GitHub |
+
+---
+
+## 📁 Dataset Overview
+
+The project uses customer-level e-commerce behaviour data.
+
+- **Total Records:** 29,094
+- **Features:**
+  - `user_id` – Unique customer identifier.
+  - `total_views` – Total product views by a customer.
+  - `total_carts` – Total cart additions.
+  - `total_removes` – Total cart removals.
+  - `made_purchase` – Purchase status (1 = Purchased, 0 = Not Purchased).
+
+**Target Variable:** `made_purchase`
+
+---
+
+## 🔍 Project Workflow
+
+### 1️⃣ Data Analysis & Preparation – Python
+
+- Loaded the dataset using Pandas.
+- Inspected data structure and feature distributions.
+- Analysed customer activity and purchasing patterns.
+- Prepared features and target variable for Machine Learning.
+
+### 2️⃣ SQL-Based Funnel Analysis – SQLite
+
+Created a local SQLite database and performed customer behaviour analysis using SQL.
+
+Key SQL concepts used:
+
+- **CTEs (Common Table Expressions):** Structured complex queries into manageable steps.
+- **CASE WHEN:** Created conditional customer segments.
+- **GROUP BY:** Analysed customer purchase and engagement categories.
+- **Aggregate Functions:** Used COUNT, SUM and ROUND for business metrics.
+- **Conditional Aggregation:** Calculated funnel activity and conversion metrics.
+
+Key analyses:
+- Customer overview and purchase distribution.
+- Product views, cart additions and completed purchases.
+- Cart abandonment identification.
+- Customer engagement segmentation.
+- Funnel conversion rate analysis.
+
+### 3️⃣ Machine Learning – Purchase Propensity Model 🤖
+
+Developed a **Logistic Regression classification model** to estimate whether a customer is likely to complete a purchase.
+
+Model development included:
+
+- Train-test split with stratification.
+- Feature scaling using StandardScaler.
+- Handling class imbalance using `class_weight='balanced'`.
+- Model evaluation using:
+  - Accuracy
+  - Precision
+  - Recall
+  - F1-score
+  - ROC-AUC
+  - Confusion Matrix
+- Probability threshold comparison to understand classification trade-offs.
+
+### 4️⃣ Business Intelligence – Power BI Dashboard 📊
+
+Built an interactive dashboard to present key business metrics and customer behaviour patterns.
+
+Dashboard includes:
+
+- 👥 Total Customers
+- 👀 Total Product Views
+- 🛒 Total Cart Additions
+- 💳 Total Purchases
+- 📈 Purchase Conversion Rate
+- 🚨 Cart Abandonment
+- 📊 Customer Engagement Overview
+- 🍩 Purchase vs. Non-Purchase Distribution
+- 🛍️ Cart Activity by Purchase Status
+- 📋 Cart Abandonment Details
+
+---
+
+## 📌 Key Business Insights
+
+Based on the dataset:
+
+| Metric | Result |
+|---|---:|
+| Total Customers | 29,094 |
+| Total Purchases | 1,791 |
+| Non-Purchasing Customers | 27,303 |
+| Total Product Views | 141,431 |
+| Total Cart Additions | 6,334 |
+| Cart Abandonment | 1,781 |
+| Purchase Conversion Rate | 6.16% |
+
+**Key Observation:** Only approximately 6.16% of customers completed a purchase, highlighting an opportunity to investigate customer drop-offs and improve conversion.
+
+---
+
+## 📂 Repository Structure
+
+```text
+E-Commerce-and-Funnel-Analysis/
+│
+├── notebooks/
+│   └── propensity_model.ipynb
+│
+├── sql_scripts/
+│   ├── ecommerce.db
+│   └── funnel_analysis.sql
+│
+├── user_behavior_ml.csv
+├── dashboard.png
+└── README.md
+```
+
+---
+
+## 🖼️ Dashboard Preview
+
+![Power BI Dashboard](dashboard.png)
+
+---
+
+## 🚀 Conclusion
+
+This project demonstrates an end-to-end analytics workflow by combining SQL-based business analysis, Python-based data exploration, Logistic Regression modelling, and Power BI visualisation.
+
+The objective is not just to analyse customer activity, but to understand purchasing behaviour, identify potential conversion issues, and use predictive analytics to support better business decisions.
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
 👨‍💻 **Author:** Tavinder Singh
