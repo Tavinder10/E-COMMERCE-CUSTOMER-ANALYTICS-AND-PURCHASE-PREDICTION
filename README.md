@@ -1,4 +1,4 @@
- 🛒 E-COMMERCE-CUSTOMER-ANALYTICS-AND-PURCHASE-PREDICTION
+# 🛒 E-COMMERCE CUSTOMER ANALYTICS & PURCHASE PREDICTION
 
 An end-to-end data analytics and machine learning project focused on understanding e-commerce customer behaviour, analysing purchase funnels, identifying cart abandonment, and predicting customer purchase likelihood.
 
